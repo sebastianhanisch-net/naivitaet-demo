@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8.0
+scipy>=1.11      # nur die Orakel-Tests (MILP-Dualisierung gegen die Verzweigung)
+networkx>=3.2    # nur die Orakel-Tests (Betweenness gegen die Bibliothek)
